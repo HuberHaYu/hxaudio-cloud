@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T18:57:07Z",
+  "generated_at": "2026-12-10T16:29:33Z",
   "name": "HXAudio Pro 云端预设",
   "notice": "部分高质量调音参数已通过审核",
   "min_app_version_code": 400000001,
@@ -10,14 +10,14 @@
   ],
   "index": {
     "path": "api/v1/index.json",
-    "sha256": "3e7e317d31348f37f53a15a957cc2613f970d205a20c4179348d92f1a30b048e",
+    "sha256": "c98a33130643e4123cd6d5b8e2f96991ec90b65ea9acf58fe58a217fee0770f1",
     "preset_count": 52
   },
   "rating": {
     "min": 1,
     "max": 5,
-    "total_votes": 140,
-    "global_mean": 3.893,
+    "total_votes": 141,
+    "global_mean": 3.901,
     "prior_weight": 5,
     "submit_endpoint": null,
     "github_client_id": "Iv23liUcbHth1Mq21VY2",
