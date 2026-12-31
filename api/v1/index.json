@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T06:18:17Z",
+  "generated_at": "2026-12-31T08:13:35Z",
   "frequencies": {
     "pre_eq_hz": [
       31,
@@ -282,7 +282,7 @@
       "rating": {
         "count": 19,
         "average": 3.84,
-        "weighted": 3.848,
+        "weighted": 3.85,
         "histogram": [
           2,
           1,
@@ -391,7 +391,7 @@
       "rating": {
         "count": 2,
         "average": 3.0,
-        "weighted": 3.621,
+        "weighted": 3.627,
         "histogram": [
           0,
           1,
@@ -489,7 +489,7 @@
       "rating": {
         "count": 1,
         "average": 5.0,
-        "weighted": 4.058,
+        "weighted": 4.065,
         "histogram": [
           0,
           0,
@@ -592,7 +592,7 @@
       "rating": {
         "count": 0,
         "average": null,
-        "weighted": 3.87,
+        "weighted": 3.878,
         "histogram": [
           0,
           0,
@@ -692,7 +692,7 @@
       "rating": {
         "count": 17,
         "average": 4.0,
-        "weighted": 3.97,
+        "weighted": 3.972,
         "histogram": [
           1,
           2,
@@ -796,7 +796,7 @@
       "rating": {
         "count": 0,
         "average": null,
-        "weighted": 3.87,
+        "weighted": 3.878,
         "histogram": [
           0,
           0,
@@ -900,15 +900,15 @@
         ]
       },
       "rating": {
-        "count": 2,
+        "count": 3,
         "average": 5.0,
-        "weighted": 4.193,
+        "weighted": 4.299,
         "histogram": [
           0,
           0,
           0,
           0,
-          2
+          3
         ]
       }
     },
@@ -1005,7 +1005,7 @@
       "rating": {
         "count": 6,
         "average": 1.5,
-        "weighted": 2.577,
+        "weighted": 2.581,
         "histogram": [
           5,
           0,
@@ -1188,7 +1188,7 @@
       "rating": {
         "count": 0,
         "average": null,
-        "weighted": 3.87,
+        "weighted": 3.878,
         "histogram": [
           0,
           0,
@@ -1291,7 +1291,7 @@
       "rating": {
         "count": 0,
         "average": null,
-        "weighted": 3.87,
+        "weighted": 3.878,
         "histogram": [
           0,
           0,
@@ -1396,7 +1396,7 @@
       "rating": {
         "count": 9,
         "average": 5.0,
-        "weighted": 4.596,
+        "weighted": 4.599,
         "histogram": [
           0,
           0,
@@ -1499,7 +1499,7 @@
       "rating": {
         "count": 0,
         "average": null,
-        "weighted": 3.87,
+        "weighted": 3.878,
         "histogram": [
           0,
           0,
@@ -1601,7 +1601,7 @@
       "rating": {
         "count": 1,
         "average": 5.0,
-        "weighted": 4.058,
+        "weighted": 4.065,
         "histogram": [
           0,
           0,
@@ -1772,7 +1772,7 @@
       "rating": {
         "count": 2,
         "average": 5.0,
-        "weighted": 4.193,
+        "weighted": 4.199,
         "histogram": [
           0,
           0,
@@ -1876,7 +1876,7 @@
       "rating": {
         "count": 2,
         "average": 4.5,
-        "weighted": 4.05,
+        "weighted": 4.056,
         "histogram": [
           0,
           0,
@@ -2044,7 +2044,7 @@
       "rating": {
         "count": 3,
         "average": 4.33,
-        "weighted": 4.044,
+        "weighted": 4.049,
         "histogram": [
           0,
           0,
@@ -2203,7 +2203,7 @@
       "rating": {
         "count": 3,
         "average": 2.33,
-        "weighted": 3.294,
+        "weighted": 3.299,
         "histogram": [
           2,
           0,
@@ -2321,7 +2321,7 @@
       "rating": {
         "count": 6,
         "average": 1.17,
-        "weighted": 2.395,
+        "weighted": 2.399,
         "histogram": [
           5,
           1,
@@ -2491,7 +2491,7 @@
       "rating": {
         "count": 3,
         "average": 1.0,
-        "weighted": 2.794,
+        "weighted": 2.799,
         "histogram": [
           3,
           0,
@@ -2593,7 +2593,7 @@
       "rating": {
         "count": 3,
         "average": 4.33,
-        "weighted": 4.044,
+        "weighted": 4.049,
         "histogram": [
           0,
           0,
@@ -2697,7 +2697,7 @@
       "rating": {
         "count": 0,
         "average": null,
-        "weighted": 3.87,
+        "weighted": 3.878,
         "histogram": [
           0,
           0,
@@ -2867,7 +2867,7 @@
       "rating": {
         "count": 1,
         "average": 3.0,
-        "weighted": 3.725,
+        "weighted": 3.732,
         "histogram": [
           0,
           0,
@@ -2968,7 +2968,7 @@
       "rating": {
         "count": 0,
         "average": null,
-        "weighted": 3.87,
+        "weighted": 3.878,
         "histogram": [
           0,
           0,
@@ -3070,7 +3070,7 @@
       "rating": {
         "count": 3,
         "average": 4.67,
-        "weighted": 4.169,
+        "weighted": 4.174,
         "histogram": [
           0,
           0,
@@ -3260,7 +3260,7 @@
       "rating": {
         "count": 14,
         "average": 3.64,
-        "weighted": 3.703,
+        "weighted": 3.705,
         "histogram": [
           2,
           2,
@@ -3366,7 +3366,7 @@
       "rating": {
         "count": 0,
         "average": null,
-        "weighted": 3.87,
+        "weighted": 3.878,
         "histogram": [
           0,
           0,
@@ -3536,7 +3536,7 @@
       "rating": {
         "count": 0,
         "average": null,
-        "weighted": 3.87,
+        "weighted": 3.878,
         "histogram": [
           0,
           0,
@@ -3637,7 +3637,7 @@
       "rating": {
         "count": 0,
         "average": null,
-        "weighted": 3.87,
+        "weighted": 3.878,
         "histogram": [
           0,
           0,
@@ -3736,7 +3736,7 @@
       "rating": {
         "count": 1,
         "average": 5.0,
-        "weighted": 4.058,
+        "weighted": 4.065,
         "histogram": [
           0,
           0,
@@ -3904,7 +3904,7 @@
       "rating": {
         "count": 1,
         "average": 4.0,
-        "weighted": 3.892,
+        "weighted": 3.898,
         "histogram": [
           0,
           0,
@@ -4073,7 +4073,7 @@
       "rating": {
         "count": 4,
         "average": 4.5,
-        "weighted": 4.15,
+        "weighted": 4.154,
         "histogram": [
           0,
           0,
@@ -4177,7 +4177,7 @@
       "rating": {
         "count": 1,
         "average": 1.0,
-        "weighted": 3.392,
+        "weighted": 3.398,
         "histogram": [
           1,
           0,
@@ -4280,7 +4280,7 @@
       "rating": {
         "count": 1,
         "average": 5.0,
-        "weighted": 4.058,
+        "weighted": 4.065,
         "histogram": [
           0,
           0,
@@ -4383,7 +4383,7 @@
       "rating": {
         "count": 0,
         "average": null,
-        "weighted": 3.87,
+        "weighted": 3.878,
         "histogram": [
           0,
           0,
@@ -4485,7 +4485,7 @@
       "rating": {
         "count": 0,
         "average": null,
-        "weighted": 3.87,
+        "weighted": 3.878,
         "histogram": [
           0,
           0,
@@ -4587,7 +4587,7 @@
       "rating": {
         "count": 0,
         "average": null,
-        "weighted": 3.87,
+        "weighted": 3.878,
         "histogram": [
           0,
           0,
@@ -4691,7 +4691,7 @@
       "rating": {
         "count": 1,
         "average": 5.0,
-        "weighted": 4.058,
+        "weighted": 4.065,
         "histogram": [
           0,
           0,
@@ -4793,7 +4793,7 @@
       "rating": {
         "count": 2,
         "average": 3.5,
-        "weighted": 3.764,
+        "weighted": 3.77,
         "histogram": [
           0,
           0,
@@ -4961,7 +4961,7 @@
       "rating": {
         "count": 0,
         "average": null,
-        "weighted": 3.87,
+        "weighted": 3.878,
         "histogram": [
           0,
           0,
@@ -5064,7 +5064,7 @@
       "rating": {
         "count": 5,
         "average": 5.0,
-        "weighted": 4.435,
+        "weighted": 4.439,
         "histogram": [
           0,
           0,
@@ -5167,7 +5167,7 @@
       "rating": {
         "count": 1,
         "average": 5.0,
-        "weighted": 4.058,
+        "weighted": 4.065,
         "histogram": [
           0,
           0,
@@ -5335,7 +5335,7 @@
       "rating": {
         "count": 4,
         "average": 3.5,
-        "weighted": 3.706,
+        "weighted": 3.71,
         "histogram": [
           1,
           0,
@@ -5433,7 +5433,7 @@
       "rating": {
         "count": 0,
         "average": null,
-        "weighted": 3.87,
+        "weighted": 3.878,
         "histogram": [
           0,
           0,
@@ -5603,7 +5603,7 @@
       "rating": {
         "count": 0,
         "average": null,
-        "weighted": 3.87,
+        "weighted": 3.878,
         "histogram": [
           0,
           0,
@@ -5771,7 +5771,7 @@
       "rating": {
         "count": 3,
         "average": 5.0,
-        "weighted": 4.294,
+        "weighted": 4.299,
         "histogram": [
           0,
           0,
@@ -5880,7 +5880,7 @@
       "rating": {
         "count": 9,
         "average": 4.0,
-        "weighted": 3.954,
+        "weighted": 3.956,
         "histogram": [
           0,
           1,
@@ -5983,7 +5983,7 @@
       "rating": {
         "count": 0,
         "average": null,
-        "weighted": 3.87,
+        "weighted": 3.878,
         "histogram": [
           0,
           0,
@@ -6093,7 +6093,7 @@
       "rating": {
         "count": 1,
         "average": 3.0,
-        "weighted": 3.725,
+        "weighted": 3.732,
         "histogram": [
           0,
           0,
@@ -6197,7 +6197,7 @@
       "rating": {
         "count": 4,
         "average": 4.0,
-        "weighted": 3.928,
+        "weighted": 3.932,
         "histogram": [
           0,
           0,
@@ -6301,7 +6301,7 @@
       "rating": {
         "count": 11,
         "average": 5.0,
-        "weighted": 4.647,
+        "weighted": 4.649,
         "histogram": [
           0,
           0,
@@ -6404,7 +6404,7 @@
       "rating": {
         "count": 0,
         "average": null,
-        "weighted": 3.87,
+        "weighted": 3.878,
         "histogram": [
           0,
           0,
@@ -6573,7 +6573,7 @@
       "rating": {
         "count": 0,
         "average": null,
-        "weighted": 3.87,
+        "weighted": 3.878,
         "histogram": [
           0,
           0,
